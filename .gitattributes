@@ -1,0 +1,5 @@
+* text=auto eol=lf
+recording.json -text
+replay.json -text
+validation.json -text
+*.png binary

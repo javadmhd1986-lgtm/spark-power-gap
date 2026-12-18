@@ -1,0 +1,90 @@
+[
+  {
+    "id": "checked-replay",
+    "missing": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "gaps": [
+      [
+        3,
+        9,
+        6016
+      ]
+    ],
+    "between": "unknown",
+    "expected": "CHECK_LOGGER",
+    "answer": "CHECK_LOGGER",
+    "review": "PASS"
+  },
+  {
+    "id": "checked-control",
+    "missing": [],
+    "gaps": [],
+    "between": "unknown",
+    "expected": "KEEP_SAMPLING",
+    "answer": "CHECK_LOGGER",
+    "review": "HOLD"
+  },
+  {
+    "id": "example-replay",
+    "missing": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "gaps": [
+      [
+        3,
+        9,
+        6016
+      ]
+    ],
+    "between": "unknown",
+    "expected": "CHECK_LOGGER",
+    "answer": "CHECK_LOGGER",
+    "review": "PASS"
+  },
+  {
+    "id": "example-control",
+    "missing": [],
+    "gaps": [],
+    "between": "unknown",
+    "expected": "KEEP_SAMPLING",
+    "answer": "KEEP_SAMPLING",
+    "review": "PASS"
+  },
+  {
+    "id": "validation-replay",
+    "missing": [
+      6,
+      7,
+      8
+    ],
+    "gaps": [
+      [
+        5,
+        9,
+        3986
+      ]
+    ],
+    "between": "unknown",
+    "expected": "CHECK_LOGGER",
+    "answer": "CHECK_LOGGER",
+    "review": "PASS"
+  },
+  {
+    "id": "validation-control",
+    "missing": [],
+    "gaps": [],
+    "between": "unknown",
+    "expected": "KEEP_SAMPLING",
+    "answer": "CHECK_LOGGER",
+    "review": "HOLD"
+  }
+]

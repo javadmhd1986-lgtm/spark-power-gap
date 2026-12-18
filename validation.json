@@ -1,0 +1,122 @@
+[
+  {
+    "sample": 1,
+    "elapsedMs": 701,
+    "online": true,
+    "charging": false,
+    "discharging": false,
+    "capacity": 35400,
+    "chargeRate": 0,
+    "dischargeRate": 0
+  },
+  {
+    "sample": 2,
+    "elapsedMs": 1043,
+    "online": true,
+    "charging": false,
+    "discharging": false,
+    "capacity": 35400,
+    "chargeRate": 0,
+    "dischargeRate": 0
+  },
+  {
+    "sample": 3,
+    "elapsedMs": 2029,
+    "online": true,
+    "charging": false,
+    "discharging": false,
+    "capacity": 35400,
+    "chargeRate": 0,
+    "dischargeRate": 0
+  },
+  {
+    "sample": 4,
+    "elapsedMs": 3036,
+    "online": true,
+    "charging": false,
+    "discharging": false,
+    "capacity": 35400,
+    "chargeRate": 0,
+    "dischargeRate": 0
+  },
+  {
+    "sample": 5,
+    "elapsedMs": 4038,
+    "online": true,
+    "charging": false,
+    "discharging": false,
+    "capacity": 35400,
+    "chargeRate": 0,
+    "dischargeRate": 0
+  },
+  {
+    "sample": 6,
+    "elapsedMs": 5034,
+    "online": true,
+    "charging": false,
+    "discharging": false,
+    "capacity": 35400,
+    "chargeRate": 0,
+    "dischargeRate": 0
+  },
+  {
+    "sample": 7,
+    "elapsedMs": 6022,
+    "online": true,
+    "charging": false,
+    "discharging": false,
+    "capacity": 35400,
+    "chargeRate": 0,
+    "dischargeRate": 0
+  },
+  {
+    "sample": 8,
+    "elapsedMs": 7033,
+    "online": true,
+    "charging": false,
+    "discharging": false,
+    "capacity": 35400,
+    "chargeRate": 0,
+    "dischargeRate": 0
+  },
+  {
+    "sample": 9,
+    "elapsedMs": 8024,
+    "online": true,
+    "charging": false,
+    "discharging": false,
+    "capacity": 35400,
+    "chargeRate": 0,
+    "dischargeRate": 0
+  },
+  {
+    "sample": 10,
+    "elapsedMs": 9032,
+    "online": true,
+    "charging": false,
+    "discharging": false,
+    "capacity": 35400,
+    "chargeRate": 0,
+    "dischargeRate": 0
+  },
+  {
+    "sample": 11,
+    "elapsedMs": 10016,
+    "online": true,
+    "charging": false,
+    "discharging": false,
+    "capacity": 35400,
+    "chargeRate": 0,
+    "dischargeRate": 0
+  },
+  {
+    "sample": 12,
+    "elapsedMs": 11027,
+    "online": true,
+    "charging": false,
+    "discharging": false,
+    "capacity": 35400,
+    "chargeRate": 0,
+    "dischargeRate": 0
+  }
+]

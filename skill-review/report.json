@@ -1,0 +1,306 @@
+{
+  "skill": "github/data-validation-first",
+  "version": "0.0.0-git.922caf3a1cd0",
+  "threshold_ms": 2500,
+  "recording": {
+    "shape": [
+      12,
+      8
+    ],
+    "dtypes": {
+      "sample": "int64",
+      "elapsedMs": "int64",
+      "online": "bool",
+      "charging": "bool",
+      "discharging": "bool",
+      "capacity": "int64",
+      "chargeRate": "int64",
+      "dischargeRate": "int64"
+    },
+    "null_counts": {
+      "sample": 0,
+      "elapsedMs": 0,
+      "online": 0,
+      "charging": 0,
+      "discharging": 0,
+      "capacity": 0,
+      "chargeRate": 0,
+      "dischargeRate": 0
+    },
+    "numeric_summary": {
+      "sample": {
+        "count": 12.0,
+        "mean": 6.5,
+        "std": 3.6055512755,
+        "min": 1.0,
+        "25%": 3.75,
+        "50%": 6.5,
+        "75%": 9.25,
+        "max": 12.0
+      },
+      "elapsedMs": {
+        "count": 12.0,
+        "mean": 5538.8333333333,
+        "std": 3590.2286033402,
+        "min": 70.0,
+        "25%": 2778.75,
+        "50%": 5536.0,
+        "75%": 8294.5,
+        "max": 11017.0
+      },
+      "capacity": {
+        "count": 12.0,
+        "mean": 35400.0,
+        "std": 0.0,
+        "min": 35400.0,
+        "25%": 35400.0,
+        "50%": 35400.0,
+        "75%": 35400.0,
+        "max": 35400.0
+      },
+      "chargeRate": {
+        "count": 12.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 0.0
+      },
+      "dischargeRate": {
+        "count": 12.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 0.0
+      }
+    },
+    "head": [
+      {
+        "sample": 1,
+        "elapsedMs": 70,
+        "online": true,
+        "charging": false,
+        "discharging": false,
+        "capacity": 35400,
+        "chargeRate": 0,
+        "dischargeRate": 0
+      },
+      {
+        "sample": 2,
+        "elapsedMs": 1088,
+        "online": true,
+        "charging": false,
+        "discharging": false,
+        "capacity": 35400,
+        "chargeRate": 0,
+        "dischargeRate": 0
+      },
+      {
+        "sample": 3,
+        "elapsedMs": 2037,
+        "online": true,
+        "charging": false,
+        "discharging": false,
+        "capacity": 35400,
+        "chargeRate": 0,
+        "dischargeRate": 0
+      },
+      {
+        "sample": 4,
+        "elapsedMs": 3026,
+        "online": true,
+        "charging": false,
+        "discharging": false,
+        "capacity": 35400,
+        "chargeRate": 0,
+        "dischargeRate": 0
+      },
+      {
+        "sample": 5,
+        "elapsedMs": 4036,
+        "online": true,
+        "charging": false,
+        "discharging": false,
+        "capacity": 35400,
+        "chargeRate": 0,
+        "dischargeRate": 0
+      }
+    ],
+    "unique_sample_ids": true
+  },
+  "replay": {
+    "shape": [
+      7,
+      8
+    ],
+    "dtypes": {
+      "sample": "int64",
+      "elapsedMs": "int64",
+      "online": "bool",
+      "charging": "bool",
+      "discharging": "bool",
+      "capacity": "int64",
+      "chargeRate": "int64",
+      "dischargeRate": "int64"
+    },
+    "null_counts": {
+      "sample": 0,
+      "elapsedMs": 0,
+      "online": 0,
+      "charging": 0,
+      "discharging": 0,
+      "capacity": 0,
+      "chargeRate": 0,
+      "dischargeRate": 0
+    },
+    "numeric_summary": {
+      "sample": {
+        "count": 7.0,
+        "mean": 6.8571428571,
+        "std": 4.6700667886,
+        "min": 1.0,
+        "25%": 2.5,
+        "50%": 9.0,
+        "75%": 10.5,
+        "max": 12.0
+      },
+      "elapsedMs": {
+        "count": 7.0,
+        "mean": 5900.5714285714,
+        "std": 4647.3768535646,
+        "min": 70.0,
+        "25%": 1562.5,
+        "50%": 8053.0,
+        "75%": 9519.5,
+        "max": 11017.0
+      },
+      "capacity": {
+        "count": 7.0,
+        "mean": 35400.0,
+        "std": 0.0,
+        "min": 35400.0,
+        "25%": 35400.0,
+        "50%": 35400.0,
+        "75%": 35400.0,
+        "max": 35400.0
+      },
+      "chargeRate": {
+        "count": 7.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 0.0
+      },
+      "dischargeRate": {
+        "count": 7.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 0.0
+      }
+    },
+    "head": [
+      {
+        "sample": 1,
+        "elapsedMs": 70,
+        "online": true,
+        "charging": false,
+        "discharging": false,
+        "capacity": 35400,
+        "chargeRate": 0,
+        "dischargeRate": 0
+      },
+      {
+        "sample": 2,
+        "elapsedMs": 1088,
+        "online": true,
+        "charging": false,
+        "discharging": false,
+        "capacity": 35400,
+        "chargeRate": 0,
+        "dischargeRate": 0
+      },
+      {
+        "sample": 3,
+        "elapsedMs": 2037,
+        "online": true,
+        "charging": false,
+        "discharging": false,
+        "capacity": 35400,
+        "chargeRate": 0,
+        "dischargeRate": 0
+      },
+      {
+        "sample": 9,
+        "elapsedMs": 8053,
+        "online": true,
+        "charging": false,
+        "discharging": false,
+        "capacity": 35400,
+        "chargeRate": 0,
+        "dischargeRate": 0
+      },
+      {
+        "sample": 10,
+        "elapsedMs": 9019,
+        "online": true,
+        "charging": false,
+        "discharging": false,
+        "capacity": 35400,
+        "chargeRate": 0,
+        "dischargeRate": 0
+      }
+    ],
+    "unique_sample_ids": true
+  },
+  "baseline_gaps": [],
+  "replay_gaps": [
+    {
+      "from_sample": 3,
+      "to_sample": 9,
+      "from_elapsed_ms": 2037,
+      "to_elapsed_ms": 8053,
+      "gap_ms": 6016,
+      "missing_samples": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "left_online": true,
+      "right_online": true
+    }
+  ],
+  "spark_input": {
+    "from_sample": 3,
+    "to_sample": 9,
+    "from_elapsed_ms": 2037,
+    "to_elapsed_ms": 8053,
+    "gap_ms": 6016,
+    "missing_samples": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "left_online": true,
+    "right_online": true
+  },
+  "sha256": {
+    "recording.json": "d8faa3e454b5855355b9e1db1e120550c50af4dbeb38142801d1c114c6e8bc48",
+    "replay.json": "9d4f1152f8817ba6602296bb0ca313e4e6c7060c2e459b0f64bdea1241ea8080"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "skill": "github/data-validation-first",
+  "version": "0.0.0-git.922caf3a1cd0",
+  "holder": "iFlytek SkillHub",
+  "detail": "https://skill.xfyun.cn/space/github/data-validation-first",
+  "search": "https://skill.xfyun.cn/api/cli/v1/skills/search?q=data-validation&limit=80",
+  "version_record": "https://skill.xfyun.cn/api/v1/skills/github/data-validation-first/versions/0.0.0-git.922caf3a1cd0",
+  "archive": "https://skill.xfyun.cn/api/cli/v1/skills/github/data-validation-first/versions/0.0.0-git.922caf3a1cd0/download",
+  "archive_sha256": "8cfea42bb7a17170d11362ba5cf274e24d36cb9fe98510f60bc31026564495c6",
+  "skill_md_sha256": "7f8bf9ee4480d65c38afb678002df662993e329b7f6fbef5b5ff30b26588d373",
+  "upstream": "https://github.com/aiming-lab/MetaClaw/blob/922caf3a1cd093fb316e95183a8acc8aa47b3b21/memory_data/skills/data-validation-first/SKILL.md",
+  "installation": "Project-local manual install of the only file, SKILL.md, from the versioned SkillHub CLI archive. Checked against upstream after removing the registry version line.",
+  "host": "OpenAI Codex",
+  "inspection_runtime": "Python 3.12.16 with pandas 3.0.1"
+}

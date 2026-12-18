@@ -1,0 +1,7 @@
+.skills/
+__pycache__/
+fresh/
+runs/
+*.gguf
+*.exe
+*.dll
